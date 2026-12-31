@@ -1,6 +1,6 @@
 {
-  "version": "21",
-  "zip_url": "https://github.com/RocKoLa30/luna-vr-overlay/releases/download/v21/luna-vr-overlay.zip",
-  "sha256": "d3ad18848123242ef3beff73dc327ecad2d0260f6a0345de300bca56c86aeaa7",
-  "notes": "Diagnostics: live mic level in window"
+  "version": "22",
+  "zip_url": "https://github.com/RocKoLa30/luna-vr-overlay/releases/download/v22/luna-vr-overlay.zip",
+  "sha256": "9b42c643b6884dba6b0fbcdcd0a9bd1b265ace9f136a0b1598ce88e969e09662",
+  "notes": "Auto-probe every mic until one hears you + overlay error reporting"
 }
