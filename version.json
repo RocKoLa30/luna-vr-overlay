@@ -1,6 +1,6 @@
 {
-  "version": "24",
-  "zip_url": "https://github.com/RocKoLa30/luna-vr-overlay/releases/download/v24/luna-vr-overlay.zip",
-  "sha256": "4d02e64e590afabd7e9a587a40d94190078ad8cf8908674ae3de586bfa45219b",
-  "notes": "Overlay texture fix - Luna actually appears"
+  "version": "25",
+  "zip_url": "https://github.com/RocKoLa30/luna-vr-overlay/releases/download/v25/luna-vr-overlay.zip",
+  "sha256": "a3ccd9953d9ab6b3cf48ae83e35d52fb458b34030ac7a5264d3bc2a17ad50240",
+  "notes": "Stereo Quest mic fix"
 }
