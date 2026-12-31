@@ -1,6 +1,6 @@
 {
-  "version": "16",
-  "zip_url": "https://github.com/RocKoLa30/luna-vr-overlay/releases/download/v16/luna-vr-overlay.zip",
-  "sha256": "219a3ad1483a4048773631450b147a7444d896dc2f839a7fdc519466d3cce2d6",
-  "notes": "Auto Quest microphone"
+  "version": "17",
+  "zip_url": "https://github.com/RocKoLa30/luna-vr-overlay/releases/download/v17/luna-vr-overlay.zip",
+  "sha256": "f78234f91aec420617809c19e040f5891f9982d92e4428bc65caad27d079cca9",
+  "notes": "Auto Quest microphone + automatic updates"
 }
