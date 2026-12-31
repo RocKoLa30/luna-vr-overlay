@@ -1,6 +1,6 @@
 {
-  "version": "18",
-  "zip_url": "https://github.com/RocKoLa30/luna-vr-overlay/releases/download/v18/luna-vr-overlay.zip",
-  "sha256": "d72b8eecab57e4365b1b7a6212b1b61f6cb88b072ecac09f1929f84dcc1998e7",
-  "notes": "Hands-free fix: auto-gain mic, Luna stays visible"
+  "version": "19",
+  "zip_url": "https://github.com/RocKoLa30/luna-vr-overlay/releases/download/v19/luna-vr-overlay.zip",
+  "sha256": "46bfd7e3e36721cd485af25eea3fa842b73baa44551d61f56dbabd906dcbb334",
+  "notes": "Quest mic 48kHz fix - hands-free hearing"
 }
