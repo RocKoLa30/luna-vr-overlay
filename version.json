@@ -1,6 +1,6 @@
 {
-  "version": "23",
-  "zip_url": "https://github.com/RocKoLa30/luna-vr-overlay/releases/download/v23/luna-vr-overlay.zip",
-  "sha256": "9a029b67f141dcc3d3a8fe36758d22ac7c43199323588ccf73da94957fd8733d",
-  "notes": "Diagnostics button + auto-send to Luna"
+  "version": "24",
+  "zip_url": "https://github.com/RocKoLa30/luna-vr-overlay/releases/download/v24/luna-vr-overlay.zip",
+  "sha256": "4d02e64e590afabd7e9a587a40d94190078ad8cf8908674ae3de586bfa45219b",
+  "notes": "Overlay texture fix - Luna actually appears"
 }
