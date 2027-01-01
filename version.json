@@ -1,6 +1,6 @@
 {
-  "version": "25",
-  "zip_url": "https://github.com/RocKoLa30/luna-vr-overlay/releases/download/v25/luna-vr-overlay.zip",
-  "sha256": "a3ccd9953d9ab6b3cf48ae83e35d52fb458b34030ac7a5264d3bc2a17ad50240",
-  "notes": "Stereo Quest mic fix"
+  "version": "26",
+  "zip_url": "https://github.com/RocKoLa30/luna-vr-overlay/releases/download/v26/luna-vr-overlay.zip",
+  "sha256": "f31a1ac9e571d3a1fd182870f368d3245254d9be6a063d7989b68f1cc09dfacc",
+  "notes": "Overlay picture fix: never dies on RequestFailed, self-heals with fresh overlay"
 }
