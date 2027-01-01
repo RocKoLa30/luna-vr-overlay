@@ -1,6 +1,6 @@
 {
-  "version": "26",
-  "zip_url": "https://github.com/RocKoLa30/luna-vr-overlay/releases/download/v26/luna-vr-overlay.zip",
-  "sha256": "f31a1ac9e571d3a1fd182870f368d3245254d9be6a063d7989b68f1cc09dfacc",
-  "notes": "Overlay picture fix: never dies on RequestFailed, self-heals with fresh overlay"
+  "version": "27",
+  "zip_url": "https://github.com/RocKoLa30/luna-vr-overlay/releases/download/v27/luna-vr-overlay.zip",
+  "sha256": "cda7205576d9f0a5e5bdeffd7539a54be5c1ae10e52a5ee993142f5198b64c9a",
+  "notes": "Hands-free mic fix: stays on Quest mic, WASAPI copy, peak-level wake gate"
 }
